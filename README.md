@@ -1,8 +1,8 @@
 # Java Project Starter - CSE-223
 
-Java starter code for **CSE-223 Advanced Programming Workshop – Spring 2027**.
+Java starter code for **CSE-223 Advanced Programming Workshop **.
 
-This repository mirrors the organization and instructional level of the CSE222 Python project starter code. It provides the project structure and placeholders needed for students to build a small account-management application while keeping the implementation largely open-ended.
+This repository provides the project structure and placeholders needed for students to build a small account-management application while keeping the implementation largely open-ended.
 
 ## Project Structure
 
